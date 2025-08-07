@@ -17,6 +17,7 @@ https://github.com/user-attachments/assets/ed499dfd-7326-4788-a419-fdb4852e55a9
 - **Flexible AI support** — works with OpenAI & local models (like LLaMA, Gemma)
 - **Prompt history** — keep track of all your generated images
 - **Fully customizable** — adjust model settings, summary size, and prompt behavior to fit your workflow
+- **Comprehensive API docs** — see docs/API_REFERENCE.md
 
 ## 📚 How It Works
 
